@@ -14,8 +14,11 @@
 
 В репозитории есть архитектура, скриншоты и инструкция локального запуска. Это локальный MVP: оценки модели помогают разбирать материалы, но не заменяют выводы аналитика.
 
-## Активность и контакты
+## Статистика GitHub
 
-- [Публичная активность на GitHub](https://github.com/mrrybalkin-cmyk?tab=overview#contributions)
+> **Публичных репозиториев: 4** · в том числе профильный репозиторий и форк. Срез на 12.12.2026. [График активности](https://github.com/mrrybalkin-cmyk?tab=overview#contributions) обновляет GitHub.
+
+## Контакты
+
 - [Сайт и портфолио](https://rybalkin-automation.gitverse.site/portfolio/)
 - [Связь на FL.ru](https://www.fl.ru/users/mrrybalkin/portfolio/)
